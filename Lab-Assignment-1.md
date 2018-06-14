@@ -3,3 +3,9 @@
 **Name:** Madhukar Reddy, **Class ID:** 37
 
 **Lab Assignment 1**
+
+**Introduction**
+The following report is about the Python basic programming that includes basic features and OOPS Concepts.
+
+**Objective**
+The Main features in this assignment involves about Lists,tuples,Sets,Numpy,Random Numbers,Arrays,Dictionary,Classes,Methods,String Manipulations and OOPS Concepts.
