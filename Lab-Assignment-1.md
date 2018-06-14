@@ -14,4 +14,8 @@ The following report is about the Python basic programming that includes basic f
 
 * The Main features in this assignment involves about Lists,tuples,Sets,Numpy,Random numbers,Arrays,Dictionary,Classes,Methods,String Manipulations and OOPS Concepts.
 * First Program is about the Password Validation using loops and Regular Expressions
-
+* Second Program is about Getting Middle word, Longest Word and Reversing words in the sentence
+* Third Program is about finding the triplets whose sum is zero from the given list
+* Fourth program is about finding the common elements and difference from two lists
+* Fifth program is about the Classes and OOPS concepts
+* Sixth program is about finding the most frequent item in the list 
