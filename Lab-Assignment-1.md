@@ -44,9 +44,9 @@ The following report is about the Python basic programming that includes basic f
 
 **Approach:** Take two lists, iterate the list for each word and check whether each of word in list1 is there in list2. If it is present, then append that word to a list which should be a list of common words else append that elements into the other which should be the elements which are not in common. Iterate second list, and find elements which are not in first element that should fetch uncommon elements.
 
-![Common Elements](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment1/Documentation/commonelements.png) 
+![commonelements](https://github.com/sharathk91/Python-2018/blob/master/LabAssignment1/Documentation/commonelement.png)
 
-5.**Library Management System **
+5.**Library Management System**
 
 **Approach** Define the class Person with constructor and assign values of name,phno using setter methods.Display the details using getter methods. Now define the class student that inherits all members and extends the person class and map the student id,library class too extends and inherits the person and maps and displays the employee id with setter and getter methods
 
