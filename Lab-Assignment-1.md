@@ -12,4 +12,6 @@ The following report is about the Python basic programming that includes basic f
 
 **Objective**
 
-The Main features in this assignment involves about Lists,tuples,Sets,Numpy,Random Numbers,Arrays,Dictionary,Classes,Methods,String Manipulations and OOPS Concepts.
+* The Main features in this assignment involves about Lists,tuples,Sets,Numpy,Random numbers,Arrays,Dictionary,Classes,Methods,String Manipulations and OOPS Concepts.
+* First Program is about the Password Validation using loops and Regular Expressions
+
