@@ -23,4 +23,9 @@ The following report is about the Python basic programming that includes basic f
 **Question1**
 
 1.**Password validation** 
+
+**Approach:** Take the input string from the user and by using Regular Expressions find out each validation using loops and display the message appropriately.
+
 ![ValidatePassword](https://github.com/sharathk91/Python-2018/blob/master/LabAssignment1/Documentation/passwordvalidate.png)
+
+2.**Show Middle word, Longest word and Reverse the sentence**
