@@ -29,3 +29,7 @@ The following report is about the Python basic programming that includes basic f
 ![ValidatePassword](https://github.com/sharathk91/Python-2018/blob/master/LabAssignment1/Documentation/passwordvalidate.png)
 
 2.**Show Middle word, Longest word and Reverse the sentence**
+
+**Approach:** For finding the middle word, first find the length of the word.If the length of word is even then middle word is value of the middle index value and value of (middle index - 1) else it is the value of the middle index value.For finding the longest word, find the sorting order of the string using the length of word and the longest word is the value of last index value. For finding the reverse of the sentence, loop through each word of sentence and append the reverse of each word into the list which gives the reverse of the sentence.
+
+![Sentence ](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment1/Documentation/sentence.png)
