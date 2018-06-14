@@ -60,7 +60,7 @@ The following report is about the Python basic programming that includes basic f
 
 ![Frequentitem](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment1/Documentation/frequentvalue.png)
 
-**Conclusion** The above programs are the applications of whatever concepts we learned from beginning. This helps to think the logic and apply the features practically.
+**Conclusion:** The above programs are the applications of whatever concepts we learned from beginning. This helps to think the logic and apply the features practically.
 
 **References:**
 * https://stackoverflow.com/
