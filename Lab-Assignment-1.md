@@ -19,3 +19,7 @@ The following report is about the Python basic programming that includes basic f
 * Fourth program is about finding the common elements and difference from two lists
 * Fifth program is about the Classes and OOPS concepts
 * Sixth program is about finding the most frequent item in the list 
+
+**Question1**
+
+1.**Password validation** 
