@@ -6,6 +6,8 @@
 
 **Lab Assignment 1**
 
+[Youtube Link](https://youtu.be/iM2bnzxybXU)
+
 **Introduction**
 
 The following report is about the Python basic programming that includes basic features and OOPS Concepts.
