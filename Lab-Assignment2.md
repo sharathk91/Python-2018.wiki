@@ -27,6 +27,16 @@ The following report is about the python Machine learning Algorithm techniques t
 
 ![Linear & Logistic](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/LDA.png)
 
+**Differences**
+
+* In Linear Discrimination Analysis, computation of coefficient is easier to calculate than that of Logistic Regression
+
+* LR makes no assumptions on how the data is distributed however LDA makes assumptions on normally distributed variables
+
+* LDA is used for categorization and LR is used to get odd ratio of variables
+
+* Accuracy is more in LDA than compared to LR because LDA focuses on two variables where as LR concentrates on multi valued variables
+
 2. Support vector Machine
 
 ![SVM](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM.png)
