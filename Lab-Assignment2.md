@@ -25,6 +25,10 @@ The following report is about the python Machine learning Algorithm techniques t
 
 1. Linear & Logistic Regression
 
+**Approach**
+
+All the packages for Linear and logistic regression has been imported.Then the model is defined and trained over the training data.Here Irsis data set has been taken from the python package and then the accuracy of the model is predicted from the test data 
+
 ![Linear & Logistic](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/LDA.png)
 
 **Differences**
@@ -39,6 +43,10 @@ The following report is about the python Machine learning Algorithm techniques t
 
 2. Support vector Machine
 
+**Approach**
+
+SVM module is imported and then the SVM model is defined with the training data of Iris dataset and then the model is predicted with the test data.
+
 ![SVM](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM.png)
 
 ![SVM_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM_1.png)
@@ -50,6 +58,10 @@ The following report is about the python Machine learning Algorithm techniques t
 
 3. Natural Language Processing
 
+**Approach**
+
+Sample text file is read from the user and then the NLP methods are applied on each and every word present in the text file. All the NLP methods has been taken from the python library.
+
 ![NLp_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm.png)
 
 ![NLP_2](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm_1.png)
@@ -57,6 +69,10 @@ The following report is about the python Machine learning Algorithm techniques t
 ![NLP_3](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm_2.png)
 
 4. K Nearest Neighbours
+
+**Approach**
+
+KNN module is imported from package and then a model is defined with the training dataset and is then predicted with the test data to get the accuracy of the model. 
 
 * K=1
 
