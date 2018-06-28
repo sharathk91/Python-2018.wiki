@@ -43,6 +43,11 @@ The following report is about the python Machine learning Algorithm techniques t
 
 ![SVM_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM_1.png)
 
+* Linear kernel is best compared to RBF kernel because Linear kernel has more accuracy than RBF kernel and accuracy also depends on Random_state numerical
+
+* In generally linear kernel works when the features are comparatively more and RBF works better when the features are comparatively smaller
+
+
 3. Natural Language Processing
 
 ![NLp_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm.png)
