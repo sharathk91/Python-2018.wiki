@@ -24,6 +24,7 @@ The following report is about the python Machine learning Algorithm techniques t
 **Question1**
 
 1. Linear & Logistic Regression
+
 ![Linear & Logistic](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/LDA.png)
 
 2. Support vector Machine
