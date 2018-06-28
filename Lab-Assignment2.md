@@ -7,5 +7,42 @@
 **Lab Assignment 2**
 
 **Introduction**
+The following report is about the python Machine learning Algorithm techniques that includes Numpy, SciKit, Clustering, classification & regression Techniques.
 
-The following report is about the python Machine learning Algorithm techniques that includes Numpy, SciKit, Clustering, classification & regression Techniques
+**Objectives**
+
+* The main features in the list involves Linear Discrimination, logistic Regression, Support Vector machines and Natural Language Processing Algorithms
+
+* First program is about the Linear & Logistic Regression techniques that includes the differences
+
+* Second program is about the Support vector Machine Classification Technique
+
+* Third program is about the Natural Language Processing that shows the Tokenization, Lemmatization, Stemming, NER and POS for the text data
+
+* Fourth program is about the K Nearest Neighbours Classification Technique
+
+**Question1**
+
+1. Linear & Logistic Regression
+![Linear & Logistic](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/LDA.png)
+
+2. Support vector Machine
+
+![SVM](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM.png)
+
+![SVM_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/SVM_1.png)
+
+3. Natural Language Processing
+
+![NLp_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm.png)
+
+![NLP_2](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm_1.png)
+
+![NLP_3](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/lemm_2.png)
+
+4. K Nearest Neighbours
+
+![KNN_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/kmean_1.png)
+
+![KNN_2](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/kmean_2.png)
+
