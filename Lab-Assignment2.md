@@ -58,7 +58,11 @@ The following report is about the python Machine learning Algorithm techniques t
 
 4. K Nearest Neighbours
 
+* K=1
+
 ![KNN_1](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/kmean_1.png)
+
+* K=60
 
 ![KNN_2](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/kmean_2.png)
 
