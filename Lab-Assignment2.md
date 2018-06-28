@@ -66,3 +66,4 @@ The following report is about the python Machine learning Algorithm techniques t
 
 ![KNN_2](https://raw.githubusercontent.com/sharathk91/Python-2018/master/LabAssignment2/Documentation/kmean_2.png)
 
+* When the k value increases, the model will better fit into the training data and get the accurate results while compared to the less k value. The K value has more affect on the test data and hence there is a variations in the accuracy. 
