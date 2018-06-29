@@ -6,6 +6,8 @@
 
 **Lab Assignment 2**
 
+[Youtube Video](https://youtu.be/W4lVJ1UZvqY)
+
 **Introduction**
 The following report is about the python Machine learning Algorithm techniques that includes Numpy, SciKit, Clustering, classification & regression Techniques.
 
